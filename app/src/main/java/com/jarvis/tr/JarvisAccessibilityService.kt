@@ -105,7 +105,7 @@ class JarvisAccessibilityService : AccessibilityService() {
 
         val root = rootInActiveWindow
         if (root != null) {
-            data class Scored(val score: Int, val node: AccessibilityNodeInfo)
+            class Scored(val score: Int, val node: AccessibilityNodeInfo)
             val candidates = mutableListOf<Scored>()
 
             fun collect(node: AccessibilityNodeInfo?) {
