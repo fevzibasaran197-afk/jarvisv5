@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0A0F14"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="18dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="JARVIS TR v5 TURBO"
+            android:textColor="#00E5FF"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.06" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="3dp"
+            android:text="Akıllı Türkçe Ekran Kontrolü • Spotify • WhatsApp • Alarm • Gemini"
+            android:textColor="#8FA6B2"
+            android:textSize="12sp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="#121C24"
+            android:orientation="vertical"
+            android:padding="14dp">
+
+            <TextView
+                android:id="@+id/tvAccessibilityStatus"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Erişilebilirlik İzni: Kapalı"
+                android:textColor="#FF6B6B"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvPermissionsStatus"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="Mikrofon / Rehber / Arama / SMS: Eksik"
+                android:textColor="#FFD166"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvApiStatus"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="Gemini API Key: Girilmedi"
+                android:textColor="#FFD166"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvTtsStatus"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="Asistan Sesi: KAPALI (sessiz &amp; hızlı)"
+                android:textColor="#00E5FF"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvVoiceStatus"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="LIVE Modu: Kapalı"
+                android:textColor="#FF6B6B"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvAudioGuard"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:text="Video Ses Koruması: Hazır"
+                android:textColor="#8FA6B2"
+                android:textSize="12sp" />
+
+            <TextView
+                android:id="@+id/tvLastCommand"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Son komut: -"
+                android:textColor="#D6E6EE"
+                android:textSize="13sp" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnEnableAccessibility"
+            android:layout_width="match_parent"
+            android:layout_height="46dp"
+            android:layout_marginTop="10dp"
+            android:backgroundTint="#1B3A4B"
+            android:text="1. Erişilebilirlik İznini Aç"
+            android:textColor="#FFFFFF" />
+
+        <Button
+            android:id="@+id/btnRequestPermissions"
+            android:layout_width="match_parent"
+            android:layout_height="46dp"
+            android:layout_marginTop="6dp"
+            android:backgroundTint="#1B4965"
+            android:text="2. Mikrofon, Rehber ve Arama İzinlerini Ver"
+            android:textColor="#FFFFFF" />
+
+        <Button
+            android:id="@+id/btnToggleTts"
+            android:layout_width="match_parent"
+            android:layout_height="46dp"
+            android:layout_marginTop="6dp"
+            android:backgroundTint="#37474F"
+            android:text="Asistan Sesini Aç / Kapat (Şu an: KAPALI)"
+            android:textColor="#FFFFFF" />
+
+        <Button
+            android:id="@+id/btnToggleVoice"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="#00E5FF"
+            android:text="3. LIVE Modunu Başlat (60 sn)"
+            android:textColor="#071318"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:text="Gemini API Key (Opsiyonel)"
+            android:textColor="#00E5FF"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etApiKey"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:background="#121C24"
+            android:hint="AIzaSy... API anahtarı"
+            android:inputType="textPassword"
+            android:padding="12dp"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#5E7682" />
+
+        <Button
+            android:id="@+id/btnSaveApiKey"
+            android:layout_width="match_parent"
+            android:layout_height="42dp"
+            android:layout_marginTop="6dp"
+            android:backgroundTint="#2D6A4F"
+            android:text="API Key Kaydet"
+            android:textColor="#FFFFFF" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:text="Hızlı Komut Testi"
+            android:textColor="#00E5FF"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etTestCommand"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:background="#121C24"
+            android:hint="Örn: spotify'a gir duman ara / sağ üstteki shorts aç"
+            android:padding="12dp"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#5E7682" />
+
+        <Button
+            android:id="@+id/btnRunTest"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:layout_marginTop="6dp"
+            android:backgroundTint="#1E6091"
+            android:text="Çalıştır"
+            android:textColor="#FFFFFF" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:lineSpacingExtra="3dp"
+            android:text="• YouTube gir / WhatsApp'a gir / Burağa tıkla / selam yaz gönder\n• Sağ üstteki shorts videosunu aç\n• Spotify'a gir duman ara / müzik aç tarkan\n• Saat 07:30 alarm kur / 5 dakika zamanlayıcı kur\n• Ekran görüntüsü al / Ekranı kilitle / Şarjım kaç / Saat kaç\n• Konya'ya yol tarifi / Wi-Fi / Bluetooth / Fener / Kapat"
+            android:textColor="#B0C4CE"
+            android:textSize="12sp" />
+
+    </LinearLayout>
+</ScrollView>

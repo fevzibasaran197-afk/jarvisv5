@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Jarvis TR</string>
+    <string name="accessibility_service_label">Jarvis TR Ekran Kontrolü</string>
+    <string name="accessibility_service_description">Jarvis\'in LIVE modunda ekranı görüp analiz etmesi, hızlıca dokunup yazması, YouTube, Spotify ve WhatsApp otomasyonlarını ve sistem komutlarını çalıştırması için bu izin gereklidir.</string>
+</resources>
